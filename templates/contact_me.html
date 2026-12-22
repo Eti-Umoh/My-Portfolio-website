@@ -12,7 +12,7 @@
     <div class="row g-4 g-lg-5">
         <div class="col-lg-7">
             <div class="panel contact-form-card reveal d2">
-                <form method="POST">
+                <form method="POST" id="contactForm">
                     <div>{{form.hidden_tag()}}</div>
                     <div class="mb-4">
                         <div>{{form.email.label(class="form-label")}} {{form.email(class="form-control", placeholder="you@example.com")}}</div>
@@ -27,25 +27,6 @@
                         <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
                             Submit
                         </button>
-                    </div>
-
-                    <!-- Modal -->
-                    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-                        <div class="modal-dialog modal-dialog-centered">
-                            <div class="modal-content">
-                                <div class="modal-header">
-                                    <h1 class="modal-title fs-5" id="exampleModalLabel">Confirmation</h1>
-                                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                                </div>
-                                <div class="modal-body">
-                                    Are you sure you want to send this message?
-                                </div>
-                                <div class="modal-footer">
-                                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Back</button>
-                                    {{form.submit(class="btn btn-primary")}}
-                                </div>
-                            </div>
-                        </div>
                     </div>
                 </form>
             </div>
@@ -80,5 +61,24 @@
         </div>
     </div>
 </section>
+
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Confirmation</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    Are you sure you want to send this message?
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Back</button>
+                    {{form.submit(class="btn btn-primary", form="contactForm")}}
+                </div>
+            </div>
+        </div>
+    </div>
 
 {% endblock %}
