@@ -1,6 +1,6 @@
 # My Portfolio Website
 
-Personal portfolio of Etiuwem Umoh, a software developer. Built with Flask and Bootstrap 5.
+Personal portfolio of Etiuwem Umoh, a software engineer. Built with Flask and Bootstrap 5.
 
 ## Pages
 
