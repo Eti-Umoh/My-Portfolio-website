@@ -421,6 +421,20 @@ a.chip:hover {
 .project-tags { display: flex; flex-wrap: wrap; gap: .35rem; }
 .chip-sm { font-size: .75rem; padding: .18rem .6rem; margin: 0; color: var(--muted); font-weight: 500; }
 .project-list li::before { padding-top: .1rem; }
+.project-links { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
+.project-link {
+  display: inline-flex; align-items: center; gap: .35rem;
+  padding: .28rem .8rem;
+  border-radius: 999px;
+  font-size: .8rem; font-weight: 600;
+  color: var(--text);
+  background: var(--accent-soft);
+  border: 1px solid rgba(255, 77, 109, .35);
+  transition: background .2s ease, transform .2s ease, border-color .2s ease;
+}
+.project-link span { transition: transform .2s ease; }
+.project-link:hover { background: var(--grad); border-color: transparent; color: #fff; transform: translateY(-2px); }
+.project-link:hover span { transform: translate(2px, -2px); }
 
 /* ---------- Experience timeline ---------- */
 .experience { margin-top: 5rem; }
